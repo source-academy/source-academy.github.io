@@ -1,0 +1,14 @@
+# source-academy.github.io
+
+The old address of Source Academy. It now only redirects to <https://sourceacademy.org>.
+
+## What is in this repository
+
+- `index.html` and `404.html` redirect every visit to <https://sourceacademy.org>.
+- `service-worker.js` unregisters the service workers that earlier versions of the site installed in visitors' browsers, so that they stop serving stale pages.
+
+There is no build step and nothing to install.
+
+## Where the real code is
+
+The application lives in [source-academy/frontend](https://github.com/source-academy/frontend), and its built output is published in [source-academy/sourceacademy.org](https://github.com/source-academy/sourceacademy.org). The organisation overview is at <https://github.com/source-academy>.
