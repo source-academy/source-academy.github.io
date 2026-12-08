@@ -12,3 +12,9 @@ There is no build step and nothing to install.
 ## Where the real code is
 
 The application lives in [source-academy/frontend](https://github.com/source-academy/frontend), and its built output is published in [source-academy/sourceacademy.org](https://github.com/source-academy/sourceacademy.org). The organisation overview is at <https://github.com/source-academy>.
+
+## Maintenance
+
+Kept on purpose: it is the old address of Source Academy, and it must keep redirecting visitors to <https://sourceacademy.org>.
+
+Maintained by the organisation owners of Source Academy. Who works on Source Academy: <https://sourceacademy.org/contributors>. To report a problem, open an issue in this repository.
