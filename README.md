@@ -2,6 +2,8 @@
 
 The old address of Source Academy. It now only redirects to <https://sourceacademy.org>.
 
+Documentation: <https://docs.sourceacademy.org>.
+
 ## What is in this repository
 
 - `index.html` and `404.html` redirect every visit to <https://sourceacademy.org>.
