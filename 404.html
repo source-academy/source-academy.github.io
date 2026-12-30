@@ -1,5 +1,13 @@
 <!DOCTYPE html>
-<p>This site has moved to <a href="https://sourceacademy.org">https://sourceacademy.org</a>. You should be redirected automatically; otherwise, please change the URL manually or click on the above link.</p>
+<meta charset="utf-8">
+<p>This site has moved to <a href="https://sourceacademy.org">https://sourceacademy.org</a>, and the documentation to <a href="https://docs.sourceacademy.org">https://docs.sourceacademy.org</a>. You should be redirected automatically; otherwise, please change the URL manually or click on one of the links.</p>
 <script>
-window.location.hostname = "sourceacademy.org";
+// /source/... was the address of the documentation
+var page = window.location.pathname.match(/^\/source(\/.*)?$/);
+if (page) {
+  var path = page[1] && page[1] !== "/" ? page[1] : "/javascript/";
+  window.location.replace("https://docs.sourceacademy.org" + path + window.location.search + window.location.hash);
+} else {
+  window.location.hostname = "sourceacademy.org";
+}
 </script>
