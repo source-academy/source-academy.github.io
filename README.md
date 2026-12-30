@@ -6,7 +6,8 @@ Documentation: <https://docs.sourceacademy.org>.
 
 ## What is in this repository
 
-- `index.html` and `404.html` redirect every visit to <https://sourceacademy.org>.
+- `index.html` and `404.html` redirect visits to <https://sourceacademy.org>.
+- `source/index.html` and `404.html` redirect `/source/`, the old address of the documentation, to <https://docs.sourceacademy.org>.
 - `service-worker.js` unregisters the service workers that earlier versions of the site installed in visitors' browsers, so that they stop serving stale pages.
 
 There is no build step and nothing to install.
